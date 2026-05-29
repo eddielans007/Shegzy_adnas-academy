@@ -1,0 +1,10 @@
+let firstname = "Lanlehin" 
+console.log(firstname)
+
+let school = "University of Lagos";
+console.log(school)
+
+let course = "Biochemistry";
+console.log(course)
+
+
